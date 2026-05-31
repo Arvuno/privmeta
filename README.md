@@ -1,3 +1,4 @@
+[![CI](https://github.com/Arvuno/privmeta/actions/workflows/ci.yml/badge.svg)](https://github.com/Arvuno/privmeta/actions)
 # Next.js Project
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
